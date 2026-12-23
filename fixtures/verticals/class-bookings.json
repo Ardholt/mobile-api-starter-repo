@@ -1,0 +1,10 @@
+{
+  "slug": "class-bookings",
+  "description": "Invented studio class sessions: one row per session.",
+  "records": [
+    {"id": "cls-201", "data": {"class_name": "Morning mobility", "starts_at": "2027-01-04T07:30:00", "seats_total": 12, "seats_booked": 9, "status": "scheduled"}},
+    {"id": "cls-202", "data": {"class_name": "Lunch strength", "starts_at": "2027-01-04T12:15:00", "seats_total": 8, "seats_booked": 8, "status": "full"}},
+    {"id": "cls-203", "data": {"class_name": "Evening pilates", "starts_at": "2027-01-05T18:00:00", "seats_total": 10, "seats_booked": 2, "status": "scheduled"}},
+    {"id": "cls-204", "data": {"class_name": "Saturday circuit", "starts_at": "2027-01-09T09:00:00", "seats_total": 14, "seats_booked": 0, "status": "cancelled"}}
+  ]
+}

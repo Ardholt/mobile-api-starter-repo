@@ -1,0 +1,8 @@
+{
+  "users": [
+    {"username": "stock-tester", "password": "stock-pass-1", "verticals": ["retail-stock"]},
+    {"username": "field-tester", "password": "field-pass-1", "verticals": ["field-jobs"]},
+    {"username": "studio-tester", "password": "studio-pass-1", "verticals": ["class-bookings"]},
+    {"username": "ops-tester", "password": "ops-pass-1", "verticals": ["retail-stock", "field-jobs", "class-bookings"]}
+  ]
+}

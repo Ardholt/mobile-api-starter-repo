@@ -1,0 +1,10 @@
+{
+  "slug": "field-jobs",
+  "description": "Invented field-service jobs: one row per visit.",
+  "records": [
+    {"id": "job-101", "data": {"title": "Boiler service", "site": "Flat 3, 14 Quarry Mews", "status": "open", "engineer": null}},
+    {"id": "job-102", "data": {"title": "Smoke alarm test", "site": "Unit 2, Mill Yard", "status": "in_progress", "engineer": "R. Okafor"}},
+    {"id": "job-103", "data": {"title": "Drain camera survey", "site": "9 Orchard Road", "status": "done", "engineer": "L. Brandt"}},
+    {"id": "job-104", "data": {"title": "Meter read", "site": "Flat 1, 14 Quarry Mews", "status": "open", "engineer": null}}
+  ]
+}

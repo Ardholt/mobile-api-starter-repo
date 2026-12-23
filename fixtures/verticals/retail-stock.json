@@ -1,0 +1,12 @@
+{
+  "slug": "retail-stock",
+  "description": "Invented shop stock: one row per SKU.",
+  "records": [
+    {"id": "stk-001", "data": {"sku": "CND-IVY-200", "title": "Ivory candle, 200 g", "qty": 42, "price_pence": 1450}},
+    {"id": "stk-002", "data": {"sku": "MUG-SLT-300", "title": "Slate mug, 300 ml", "qty": 18, "price_pence": 950}},
+    {"id": "stk-003", "data": {"sku": "THR-OAT-130", "title": "Oatmeal throw, 130 x 170 cm", "qty": 7, "price_pence": 4800}},
+    {"id": "stk-004", "data": {"sku": "PLN-FERN-12", "title": "Fern planter, 12 cm", "qty": 0, "price_pence": 1200}},
+    {"id": "stk-005", "data": {"sku": "CND-CED-200", "title": "Cedar candle, 200 g", "qty": 25, "price_pence": 1450}},
+    {"id": "stk-006", "data": {"sku": "MUG-CLY-300", "title": "Clay mug, 300 ml", "qty": 11, "price_pence": 1100}}
+  ]
+}
